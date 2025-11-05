@@ -1,0 +1,6 @@
+@Euroskill2018_HostAddress = http://localhost:5287
+
+GET {{Euroskill2018_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
