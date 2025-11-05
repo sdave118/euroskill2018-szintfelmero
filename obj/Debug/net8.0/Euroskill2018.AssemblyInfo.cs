@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Euroskill2018")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0fc71b1ed532abbd049cb438665ecd0374378e35")]
 [assembly: System.Reflection.AssemblyProductAttribute("Euroskill2018")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Euroskill2018")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
